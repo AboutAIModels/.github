@@ -17,6 +17,6 @@
 
 ## 相关专题
 
-[AI 模型与应用](https://github.com/CollectAIRelated) · [游戏开发实验与跨领域示例](https://github.com/Game-Challenge) · [Unity 总目录与通用组件](https://github.com/AboutUnity)
+[AI 应用与集成](https://github.com/CollectAIRelated) · [游戏开发实验室](https://github.com/Game-Challenge) · [Unity 总目录与通用组件](https://github.com/AboutUnity)
 
 [查看全部仓库](https://github.com/orgs/AboutAIModels/repositories)
