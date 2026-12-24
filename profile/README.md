@@ -15,6 +15,10 @@
 - [minimind-o](https://github.com/AboutAIModels/minimind-o)
 - [minimind-v](https://github.com/AboutAIModels/minimind-v)
 
+## OCR 训练数据
+
+- [langdata](https://github.com/AboutAIModels/langdata) · Tesseract 多语言字符集和训练资料。
+
 ## 相关专题
 
 [AI 应用与集成](https://github.com/CollectAIRelated) · [游戏开发实验室](https://github.com/Game-Challenge) · [Unity 总目录与通用组件](https://github.com/AboutUnity)
